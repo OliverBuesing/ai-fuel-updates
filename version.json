@@ -1,0 +1,16 @@
+{
+  "version": "3.2.0",
+  "firmware": "AI-Fuel-NFC-v3_2_0.bin",
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "notes": "Updates uebers Internet nur mit Freigabe, Musik in der Anleitung",
+  "sha256": {
+    "AI-Fuel-NFC-v3_2_0.bin": "08783b3a8686c6c863b9b06f9a8210169ef1c6310a00e30499cdb378d9d23b2f",
+    "index.html": "09dd629a6748e5c88ec3b36922178154b4ce2542cd80d815edb55298ca4445a2",
+    "style.css": "e1187c7dfab55d35a6088d2f865d89dc1f7635ccdc80ebc5ea2befa68509ebe4",
+    "script.js": "c9342f0ff019ba68ae67f69c498eefa9df2a5e9c21e0d82d6b1237ab542c1b1e"
+  }
+}

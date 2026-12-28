@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A110D">
+  <title>AI-Fuel NFC</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2317271F'/><path d='M50 14C68 40 80 52 80 66a30 26 0 0 1-60 0C20 52 32 40 50 14Z' fill='%23D6A850'/></svg>">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
+<linearGradient id="fuel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CCBFF"/><stop offset=".35" stop-color="#3F97EA"/><stop offset="1" stop-color="#1B559A"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#D3DAE1"/><stop offset="1" stop-color="#76838F"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FB9F0" stop-opacity=".75"/><stop offset="1" stop-color="#16263C"/></linearGradient>
+<radialGradient id="knob"><stop offset="0" stop-color="#33435C"/><stop offset="1" stop-color="#111927"/></radialGradient>
+<linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6FA"/><stop offset=".55" stop-color="#C9CFDA"/><stop offset="1" stop-color="#8790A2"/></linearGradient>
+<linearGradient id="cheek" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#DDE2EA"/><stop offset="1" stop-color="#8F98AA"/></linearGradient>
+<linearGradient id="mush" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0565A"/><stop offset="1" stop-color="#8E161C"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE8B0"/><stop offset=".45" stop-color="#D0A04A"/><stop offset="1" stop-color="#7C5520"/></linearGradient>
+<radialGradient id="cream"><stop offset="0" stop-color="#FFFBEF"/><stop offset="1" stop-color="#E6D9B8"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#0A1420" stop-opacity=".5"/></linearGradient>
+<g id="rad"><path d="M0 160 V184" stroke="#4B5763" stroke-width="5"/><circle cy="187" r="8" fill="#1A1E22" stroke="#8E979F" stroke-width="2"/></g>
+<g id="rumpf"><use href="#rad" x="268"/><path class="s" d="M336 106 L352 56 Q355 48 365 48 H377 Q384 48 384 56 V118Z"/><path class="h" d="M336 106 L352 56 Q355 48 365 48 H377 Q384 48 384 56 V118Z"/><path d="M350 62 H384 V74 H346Z"/><path class="s" d="M56 104 C90 98 130 97 180 96 H300 C330 98 360 105 385 112 V127 C350 148 320 166 290 170 H110 C84 170 62 162 56 152Z"/><path class="h" d="M56 104 C90 98 130 97 180 96 H300 C330 98 360 105 385 112 V127 C350 148 320 166 290 170 H110 C84 170 62 162 56 152Z"/><path d="M82 121 H178 V127 H82Z M308 115 H384 V121 H308Z"/><path class="s" d="M330 117 L380 112 L390 120 L340 127Z"/><path class="h" d="M330 117 L380 112 L390 120 L340 127Z"/></g>
+<g id="nase"><ellipse cx="42" cy="128" rx="4" ry="54" fill="#6A757F" stroke="#2B333A"/><path d="M39 80 Q42 72 45 80Z M39 176 Q42 184 45 176Z" fill="#F2C81E" stroke="#F2C81E" stroke-width="3"/><path d="M46 116 Q30 120 26 128 Q30 136 46 140Z" fill="#E8ECF0" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/></g>
+<g id="m_jet"><path d="M108 158 V184 M268 160 V184 M210 164 V184" stroke="#4B5763" stroke-width="5"/><g fill="#1A1E22" stroke="#8E979F" stroke-width="2"><circle cx="108" cy="187" r="7"/><circle cx="268" cy="187" r="8"/><circle cx="210" cy="187" r="8"/></g><path class="s" d="M306 104 L342 38 Q344 34 349 34 H364 Q369 34 368 40 L362 112Z"/><path class="h" d="M306 104 L342 38 Q344 34 349 34 H364 Q369 34 368 40 L362 112Z"/><path d="M340 52 H366 L365 62 H335Z" opacity=".85"/><path d="M374 114 L385 118 V143 L374 148Z" fill="#070A0F" stroke="#5B6978" stroke-width="1.2"/><path d="M122 110 C136 84 162 74 190 76 C214 80 230 92 238 105Z" fill="url(#glass)" stroke="#8FB8E6" stroke-width="1.4"/><path d="M180 76 L176 106 M134 96 C150 84 166 80 176 80" fill="none" stroke="#CFE6FF" stroke-width="1.6" opacity=".7"/><path class="s" d="M30 140 C62 122 94 112 124 108 C190 102 250 99 300 100 C332 101 356 107 376 113 V147 C350 157 320 165 280 167 H130 C90 165 56 156 30 140Z"/><path class="h" d="M30 140 C62 122 94 112 124 108 C190 102 250 99 300 100 C332 101 356 107 376 113 V147 C350 157 320 165 280 167 H130 C90 165 56 156 30 140Z"/><path d="M30 140 C62 122 94 112 124 108 C190 102 250 99 300 100 C332 101 356 107 376 113" fill="none" stroke="#E6F0FC" stroke-width="1.6" opacity=".55"/><path d="M58 134 C90 125 130 120 176 119 V123 C130 124 90 129 58 137Z M312 119 H372 V123 H312Z"/><path d="M138 126 C152 124 164 126 168 134 C166 146 154 152 138 150 C146 142 146 134 138 126Z" fill="#070A0F" stroke="#5B6978"/><path class="s" d="M314 128 L364 126 L384 133 L330 138Z"/><path class="h" d="M314 128 L364 126 L384 133 L330 138Z"/></g>
+<g id="m_heli"><path class="s" d="M296 112 L384 98 V108 L300 142Z"/><path class="h" d="M296 112 L384 98 V108 L300 142Z"/><path class="s" d="M360 100 L370 66 H384 L380 104Z M356 106 L372 128 H382 L376 104Z"/><path class="h" d="M360 100 L370 66 H384 L380 104Z M356 106 L372 128 H382 L376 104Z"/><circle cx="378" cy="100" r="22" fill="#20262C" opacity=".18"/><path d="M364 83 L392 117" stroke="#20262C" stroke-width="4" stroke-linecap="round"/><circle cx="378" cy="100" r="4" fill="#D0A04A"/><rect x="196" y="52" width="10" height="34" fill="#4B5763"/><path class="s" d="M160 92 Q166 74 190 74 H250 Q280 76 296 100Z"/><path class="h" d="M160 92 Q166 74 190 74 H250 Q280 76 296 100Z"/><path d="M160 92 Q166 74 190 74 H250 Q280 76 296 100Z" fill="#000" opacity=".3"/><ellipse cx="201" cy="50" rx="184" ry="7" fill="#7A8690" opacity=".25"/><path d="M18 52 L190 47 H212 L384 52 V56 L212 53 H190 L18 56Z" fill="#6A757F" stroke="#2B333A" stroke-width=".8"/><path d="M18 52 L46 51 V56 H18Z M356 51 L384 52 V56 H356Z" fill="#F2C81E"/><circle cx="201" cy="49" r="8" fill="url(#brass)" stroke="#5F4215"/><path class="s" d="M36 140 C40 112 82 90 140 90 H290 Q312 94 312 124 C312 152 300 172 268 172 H92 C58 172 34 160 36 140Z"/><path class="h" d="M36 140 C40 112 82 90 140 90 H290 Q312 94 312 124 C312 152 300 172 268 172 H92 C58 172 34 160 36 140Z"/><path d="M44 136 C52 112 86 97 124 97 V140 H50 Q44 140 44 136Z M132 97 H168 V140 H132Z" class="gl"/><path d="M60 122 C72 110 90 104 108 103" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/><path d="M41 149 H176 V154 H43Z"/><path d="M100 172 L94 188 M218 172 L212 188 M272 172 L276 188" stroke="#4B5763" stroke-width="5"/><path d="M60 182 Q64 190 76 190 H296" fill="none" stroke="#2B333A" stroke-width="6" stroke-linecap="round"/></g>
+<g id="m_segler"><path class="s" d="M196 100 L228 100 L366 14 Q366 8 358 9Z"/><path class="h" d="M196 100 L228 100 L366 14 Q366 8 358 9Z"/><path d="M344 18 L358 9 Q366 8 366 14 L354 21.5Z"/><path class="s" d="M352 116 L364 62 H380 L386 118Z"/><path class="h" d="M352 116 L364 62 H380 L386 118Z"/><path d="M340 60 H392 Q396 64 392 67 H342Z" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/><path d="M196 160 V185" stroke="#4B5763" stroke-width="5"/><circle cx="196" cy="188" r="7" fill="#1A1E22" stroke="#8E979F" stroke-width="2"/><path class="s" d="M20 142 C40 116 86 98 150 96 H290 C320 98 350 108 388 112 V120 C350 126 322 168 280 171 H130 C80 171 34 158 20 142Z"/><path class="h" d="M20 142 C40 116 86 98 150 96 H290 C320 98 350 108 388 112 V120 C350 126 322 168 280 171 H130 C80 171 34 158 20 142Z"/><path d="M50 124 C76 104 110 94 150 95 C158 104 160 114 158 124Z" class="gl"/><path d="M72 116 C90 106 108 101 126 100" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/><path d="M26 144 H176 V148 H34Z"/><path class="s" d="M134 128 H176 L32 193 Q18 197 17 190Z"/><path class="h" d="M134 128 H176 L32 193 Q18 197 17 190Z"/><path d="M34 178 L17 190 Q18 197 32 193 L50 185Z"/></g>
+<g id="m_tief"><use href="#rad" x="84"/><use href="#rumpf"/><path d="M108 98 C118 72 144 66 164 70 C184 75 196 88 202 97Z" class="gl"/><path d="M156 69 V97 M120 90 C130 78 142 74 150 74" fill="none" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M80 99 H58 Q46 102 45 116 V140 Q46 154 58 157 H80Z" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/><use href="#nase"/><use href="#rad" x="196"/><path class="s" d="M104 158 H226 L136 182 Q133 187 127 187 H68 Q60 187 62 180Z"/><path class="h" d="M104 158 H226 L136 182 Q133 187 127 187 H68 Q60 187 62 180Z"/><path d="M62 179 H138 V184 H62Z"/></g>
+<g id="m_mittel"><path class="s z" d="M150 98 H226 L262 62 Q262 56 254 57 H222Z"/><path class="h" d="M150 98 H226 L262 62 Q262 56 254 57 H222Z"/><use href="#rad" x="84"/><use href="#rumpf"/><use href="#rad" x="206"/><path d="M108 98 C118 72 144 66 164 70 C184 75 196 88 202 97Z" class="gl"/><path d="M156 69 V97 M120 90 C130 78 142 74 150 74" fill="none" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M80 99 H58 Q46 102 45 116 V140 Q46 154 58 157 H80Z" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/><use href="#nase"/><path class="s z" d="M92 130 H178 L106 168 Q103 173 97 173 H52 Q44 173 46 166Z"/><path class="h" d="M92 130 H178 L106 168 Q103 173 97 173 H52 Q44 173 46 166Z"/><path d="M94 131 H176" stroke="#3C1512" stroke-width="3"/></g>
+<g id="m_hoch"><use href="#rad" x="84"/><use href="#rumpf"/><use href="#rad" x="196"/><path d="M104 98 L122 76 H200 L214 97Z" class="gl"/><path d="M152 76 V97" stroke="#E8ECF0" stroke-width="4"/><path d="M80 99 H58 Q46 102 45 116 V140 Q46 154 58 157 H80Z" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/><use href="#nase"/><path d="M147 160 L123 74 H129 L153 160Z"/><path class="s z" d="M114 68 L174 28 Q178 25 186 25 H256 Q264 26 258 32 L216 74Z"/><path class="h" d="M114 68 L174 28 Q178 25 186 25 H256 Q264 26 258 32 L216 74Z"/><path class="s z" d="M96 75 Q98 62 122 62 C156 61 176 66 220 77 Q196 81 108 81 Q97 81 96 75Z"/><path class="h" d="M96 75 Q98 62 122 62 C156 61 176 66 220 77 Q196 81 108 81 Q97 81 96 75Z"/></g>
+<g id="m_doppel"><use href="#rumpf"/><path d="M222 97 L230 78 Q246 78 254 97Z" class="gl"/><path d="M136 98 V56 M190 97 V56" stroke="#E9C46A" stroke-width="5"/><path d="M80 99 H58 Q46 102 45 116 V140 Q46 154 58 157 H80Z" fill="#2B333A" stroke="#3C4650" stroke-width="1.4" stroke-linejoin="round"/><use href="#nase"/><use href="#rad" x="170"/><path class="s" d="M92 154 H196 L142 178 Q139 183 133 183 H64 Q56 183 58 176Z"/><path class="h" d="M92 154 H196 L142 178 Q139 183 133 183 H64 Q56 183 58 176Z"/><path d="M80 172 L106 56 M136 172 L178 56" stroke="#E9C46A" stroke-width="5" stroke-linecap="round"/><path class="s" d="M106 48 L166 8 Q170 5 178 5 H254 Q262 6 256 12 L214 54Z"/><path class="h" d="M106 48 L166 8 Q170 5 178 5 H254 Q262 6 256 12 L214 54Z"/><path class="s" d="M88 55 Q90 42 114 42 C148 41 174 46 218 57 Q194 61 100 61 Q89 61 88 55Z"/><path class="h" d="M88 55 Q90 42 114 42 C148 41 174 46 218 57 Q194 61 100 61 Q89 61 88 55Z"/></g>
+<g id="baum"><path d="M-2 -6 h4 v8 h-4Z" fill="#4A2F1A"/><path d="M0 -44 L10 -26 H5 L14 -12 H7 L17 -3 H-17 L-7 -12 H-14 L-5 -26 H-10Z" fill="#2F6B43"/><path d="M0 -44 L10 -26 H5 L14 -12 H7 L17 -3 H0Z" fill="#1C4A2D"/></g>
+<g id="anl"><rect x="-90" width="580" height="380" fill="#7FA2BC"/><path d="M-90 92 H490 V380 H-90Z" fill="#B08A5C"/><path d="M-90 92 H490" stroke="#EFCB78" stroke-width="3"/>
+  <path d="M266 70 C274 118 292 136 326 158 V214 L266 200Z" fill="url(#cheek)" stroke="#6C7688" stroke-width="1.5"/>
+  <path d="M92 150 L266 62 V214 L92 322Z" fill="#EEF1F5" stroke="#8E99AA"/><path d="M92 322 L266 214 L300 226 L236 330 L150 352Z" fill="#C9CFDA" stroke="#8E99AA"/>
+  <path d="M-90 81 L-90 50 L176 -20 H290 L296 26 L98 126 L-90 81Z" fill="#F7F8FA" stroke="#8E99AA"/><path d="M98 126 L296 26 V66 L98 172Z" fill="#D3DAE1" stroke="#8E99AA"/><path d="M-90 81 L98 126 V172 L-90 120Z" fill="#B4BDCA" stroke="#8E99AA"/>
+  <ellipse cx="128" cy="48" rx="78" ry="30" transform="rotate(-22 128 48)" fill="none" stroke="#55B52F" stroke-width="5"/><text transform="matrix(.9 -.36 .3 .8 84 74)" font-size="22" font-weight="800" fill="#55B52F">AI-FUEL</text>
+  <g font-weight="700" fill="#55B52F"><text transform="matrix(.88 -.5 0 1 112 232)" font-size="36">OUT</text><text transform="matrix(.88 -.5 0 1 212 158)" font-size="30">IN</text></g>
+  <path d="M114 240 L132 230 V240 L114 251Z" fill="#E8A916" stroke="#8A5F08"/>
+  <path d="M-90 114 L40 140 C62 210 84 296 158 346 L150 380 H-90Z" fill="url(#cheek)" stroke="#6C7688" stroke-width="2"/></g>
+<g id="fin"><path d="M168 200 C176 202 176 214 168 217 C140 227 116 240 60 272 L38 238 C90 218 130 202 156 199 Q163 198 168 200Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M170 202 C174 205 174 211 170 214 C164 214 161 205 165 202Z" fill="#F6D3C2"/></g>
+<g id="mini"><rect width="100" height="200" fill="#0E1B15"/><rect x="3" y="4" width="94" height="88" rx="5" fill="url(#brass)"/><rect x="5" y="6" width="90" height="84" rx="4" fill="#7FA2BC"/><path d="M5 52 H95 V86 Q95 90 91 90 H9 Q5 90 5 86Z" fill="#A9B0B2"/>
+  <g transform="translate(5 8) scale(.225)" color="#FFFFFF" fill="#C9302A"><use href="#m_jet"/></g><g transform="translate(-12 -11) scale(.32)"><use href="#anlKl"/></g><rect x="8" y="66" width="13" height="19" rx="2" fill="#3F97EA" stroke="#16222C" stroke-width="2"/>
+  <circle cx="78" cy="72" r="14" fill="#F7EFDC" stroke="#C08F3A" stroke-width="3"/><path d="M78 72 L71 64" stroke="#14202B" stroke-width="2" stroke-linecap="round"/>
+  <g font-weight="800" font-size="11"><rect x="3" y="98" width="94" height="28" rx="5" fill="url(#brass)"/><path d="M10 109 H18 V105 L26 112 L18 119 V115 H10Z" fill="#1B4F98"/><text x="34" y="116" fill="#2A1A06" data-i18n="tanken"></text>
+  <rect x="3" y="130" width="94" height="24" rx="5" fill="#8E2320"/><path d="M26 139 H18 V135 L10 142 L18 149 V145 H26Z" fill="#FFB94F"/><text x="34" y="146" fill="#FBE8B0" data-i18n="leeren"></text></g>
+  <g fill="#1C2F26" stroke="#8A6A2E" stroke-width=".8"><rect x="3" y="159" width="45" height="15" rx="4"/><rect x="52" y="159" width="45" height="15" rx="4"/><rect x="3" y="178" width="45" height="15" rx="4"/><rect x="52" y="178" width="45" height="15" rx="4"/></g></g>
+<g id="handy"><rect x="-7" y="-12" width="114" height="224" rx="14" fill="#14181D" stroke="#5B6978" stroke-width="1.5"/><rect x="36" y="-8" width="28" height="4" rx="2" fill="#2F3841"/></g>
+<g id="warn"><path d="M26 3 L50 47 H2Z" fill="#F2C81E" stroke="#6B4A17" stroke-width="2" stroke-linejoin="round"/><path d="M26 18 V32 M26 39 V39.2" stroke="#2A1B0C" stroke-width="6" stroke-linecap="round"/></g>
+</defs></svg>
+
+<div id="app">
+  <div id="offline" role="alert" data-i18n="noConn" hidden>Keine Verbindung zur Anlage. Die Werte sind alt.</div>
+
+  <!-- ═══ Schaubild: Kanister, Anlage, Modell, Rundinstrument ═══ -->
+  <div id="plant">
+    <svg id="scene" viewBox="0 -54 390 386" role="img" data-i18n-aria="scAlt">
+      <g fill="#fff" opacity=".28"><ellipse cx="300" cy="2" rx="46" ry="9"/><ellipse cx="326" cy="-6" rx="30" ry="10"/><ellipse cx="60" cy="62" rx="40" ry="8"/></g>
+      <path d="M-300 332 H690 V318 H-300Z" fill="#000" opacity=".25"/>
+      <path d="M22 152 H368 L388 304 H2Z" fill="#7FA35B"/><path d="M22 152 H368 L370 164 H20Z" fill="#6A8F49"/>
+      <path d="M60 176 H338 L372 304 H18Z" fill="#B9BDBE"/><path d="M60 176 H338 L341 186 H57Z" fill="#C9CCCC"/>
+      <path d="M118 176 L98 304 M196 176 V304 M276 176 L294 304 M47 232 H349" stroke="#9EA3A5" stroke-width="1.2"/>
+      <path d="M2 304 H388 V328 H2Z" fill="#E4E0D6"/><path d="M2 304 H388" stroke="#fff" stroke-width="2"/>
+      <use href="#baum" transform="translate(48 158) scale(.8)"/><use href="#baum" transform="translate(70 154) scale(.62)"/><use href="#baum" transform="translate(90 157) scale(.9)"/><use href="#baum" transform="translate(112 153) scale(.6)"/><use href="#baum" transform="translate(336 156) scale(.85)"/><use href="#baum" transform="translate(357 160)"/><use href="#baum" transform="translate(318 153) scale(.6)"/><use href="#baum" transform="translate(28 172) scale(1.05)"/>
+      <ellipse cx="205" cy="194" rx="150" ry="8" opacity=".25"/>
+      <g id="s_model" color="#FFFFFF" fill="#C9302A"><use id="s_modelU" href="#m_jet"/></g>
+      <text id="s_reg" class="reg" x="98" y="151"></text>
+      <rect x="182" y="104" width="122" height="60" rx="12" fill="#080D16" stroke="#4A6283" stroke-width="1.4"/>
+      <g id="s_ret" hidden>
+        <path d="M204 152 V199 H78" fill="none" stroke="#2A3547" stroke-width="10" stroke-linejoin="round"/>
+        <path id="s_retF" class="fl" d="M204 152 V199 H78" fill="none" stroke="#2A3547" stroke-width="4" stroke-dasharray="14 10"/>
+        <text x="140" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#14202B" data-i18n="ueberl">Überlauf</text>
+      </g>
+      <g fill="none" stroke-linejoin="round"><path d="M92 278 H243 V152" stroke="#2A3547" stroke-width="17"/><path d="M92 278 H243 V152" stroke="#0C121C" stroke-width="12"/>
+      <path id="s_glow" d="M92 278 H243 V152" stroke="#2A3547" stroke-width="13" opacity="0"/><path id="s_flow" class="fl" d="M92 278 H243 V152" stroke="#2A3547" stroke-width="6" stroke-dasharray="14 10"/></g>
+      <rect x="228" y="166" width="30" height="11" rx="3" fill="url(#metal)" stroke="#8398B4"/>
+      <!-- Kanister -->
+      <ellipse cx="60" cy="300" rx="46" ry="4" opacity=".35"/><path d="M34 206 V194 Q34 190 38 190 H58 Q62 190 62 194 V206" fill="none" stroke="#33434F" stroke-width="5"/>
+      <rect x="70" y="190" width="16" height="16" rx="3" fill="#378ADD"/><rect x="20" y="204" width="76" height="94" rx="11" fill="#16222C" stroke="#33434F" stroke-width="2"/>
+      <rect x="25" y="228" width="66" height="65" rx="7" fill="url(#fuel)"/><path d="M34 214 V286" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".18"/>
+      <g class="schild"><rect x="20" y="307" width="76" height="18" rx="3"/><text x="58" y="321" data-i18n="kan">Kanister</text></g>
+      <!-- Tankanlage (anlKl: auch klein in der Anleitung) -->
+      <g id="anlKl">
+      <ellipse cx="168" cy="301" rx="58" ry="4" opacity=".55"/><path d="M119 256 V241 Q119 233 127 232 L196 225" fill="none" stroke="#98A2B3" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M114 256 Q114 252 118 252 H200 V299 H178 C172 292 158 292 152 299 H118 Q114 299 114 295Z" fill="url(#case)"/><path d="M115 253 H190" stroke="#fff" stroke-width="1.6"/>
+      <path d="M178 252 L190 216 H206 V252Z" fill="#E9EDF3"/><path d="M182.5 246 L191 220 H201 L193.5 246Z" fill="#BDEB1F"/>
+      <path d="M192 299 C189 286 190 268 193 254 C197 238 194 226 199 217 C204 208 219 209 222 219 C225 231 218 244 219 256 C220 265 225 268 225 277 V289 Q224 299 214 299Z" fill="url(#cheek)" stroke="#fff" stroke-width=".8"/>
+      <rect x="205" y="264" width="11" height="6" rx="1.5" fill="#E8B923"/><g fill="#8A93A5"><circle cx="209" cy="222" r="1.4"/><circle cx="207" cy="246" r="1.4"/><circle cx="203" cy="288" r="1.4"/><circle cx="217" cy="286" r="1.4"/></g>
+      <ellipse cx="163" cy="252" rx="11" ry="2.6" fill="#7E8798"/><rect x="157" y="235" width="12" height="17" rx="2.5" fill="#11151D" stroke="#3A4456"/><path d="M160 238 V249" stroke="#4A566B" stroke-width="1.5"/>
+      <ellipse cx="135" cy="252" rx="12" ry="2.8" fill="#F2C81E"/><rect x="129" y="244" width="12" height="7" fill="#15181F"/><path d="M124 245 C123 233 129 230 135 230 C141 230 147 233 146 245Z" fill="url(#mush)"/>
+      </g>
+      <g stroke="#3A2A14" stroke-width="1"><rect x="106" y="268" width="9" height="20" rx="2" fill="#F2C200"/><rect x="221" y="268" width="9" height="20" rx="2" fill="#C9302A"/></g>
+      <circle id="s_pump" cx="168" cy="276" r="16.5" fill="url(#knob)" stroke="#6C7C94" stroke-width="3.5"/><path id="s_pumpI" d="M161 268 H166 V284 H161Z M170 268 H175 V284 H170Z" fill="#fff"/>
+      <g class="schild"><rect x="116" y="307" width="104" height="18" rx="3"/><text id="s_pumpT" x="168" y="321">Pumpe aus</text></g>
+      <!-- Tank im Modell -->
+      <g id="s_bag"><path id="s_bagP" fill="url(#fuel)" stroke="#BFE0FF" stroke-width="2.5" stroke-linejoin="round" d=""/><path id="s_bagH" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45" d=""/></g>
+      <g id="s_hart" hidden><rect x="190" y="110" width="106" height="48" rx="6" fill="#111A28" stroke="#B9C6D8" stroke-width="2"/><rect id="s_hartF" x="193" y="155" width="100" height="0" rx="3" fill="url(#fuel)"/></g>
+      <g id="s_luft" fill="#E9F4FF" opacity=".9" hidden><circle cx="228" cy="129" r="3.5"/><circle cx="243" cy="126" r="4.5"/><circle cx="258" cy="129" r="3"/></g>
+      <!-- Rundinstrument -->
+      <circle cx="323" cy="250" r="59" opacity=".35"/><circle cx="322" cy="247" r="58" fill="url(#brass)" stroke="#5F4215"/><circle cx="322" cy="247" r="50" fill="url(#cream)" stroke="#7B5A22" stroke-width="1.5"/>
+      <g fill="none" stroke-width="5"><path id="g_gruen" stroke="#3C8A3A" d=""/><path id="g_gelb" stroke="#E08A12" d=""/><path id="g_rot" stroke="#C4201F" d=""/></g><path id="g_ticks" stroke="#3A2A14" stroke-width="1.3" d=""/>
+      <g font-family="Georgia,serif" font-weight="700" fill="#2A1B0C" text-anchor="middle"><g id="g_nums"></g><text id="g_wert" x="322" y="274" font-size="16">0</text><text id="g_einh" x="322" y="285" font-size="10">mbar</text></g>
+      <path id="g_nadel" d="M308 245 L322 244.5 L363 246.5 V247.5 L322 249.5 L308 249Z" fill="#1C130A" transform="rotate(130 322 247)"/><circle cx="322" cy="247" r="6" fill="url(#brass)" stroke="#5F4215"/>
+      <g class="schild"><rect x="268" y="307" width="108" height="18" rx="3"/><text id="g_wort" x="322" y="321">Druck</text></g>
+      <circle id="s_ring" cx="88" cy="132" r="48" fill="#C4201F" fill-opacity=".1" stroke="#C4201F" stroke-width="5" hidden/>
+      <g id="s_marks" font-size="16" font-weight="750" fill="#fff" text-anchor="middle" hidden><g fill="#8E2A20" stroke="#EFCB78" stroke-width="2"><circle cx="58" cy="250" r="14"/><circle cx="243" cy="204" r="14"/><circle class="m3" cx="190" cy="106" r="14"/></g><text x="58" y="256">1</text><text x="243" y="210">2</text><text class="m3" x="190" y="112">3</text></g>
+    </svg>
+    <div class="kopf">
+      <img id="profImg" alt="" onclick="showProfileSelect()" hidden>
+      <div class="kopfT"><h1 id="mName">AI-Fuel NFC</h1><div id="mInfo"></div></div>
+      <div class="akku" id="batLevel"><span data-i18n="akkuK">Akku</span> <span id="batText">--%</span></div>
+    </div>
+  </div>
+
+  <!-- ═══ Betrieb ═══ -->
+  <main id="viewBetrieb" class="pult">
+    <section id="pHome" class="pan scroll">
+      <button class="btn btn-gold gross" id="btnFuel" onclick="startFuelAction()"><svg viewBox="0 0 60 44" aria-hidden="true"><path d="M2 15 H34 V2 L58 22 L34 42 V29 H2Z" fill="#1B559A"/></svg><span><b data-i18n="tanken">Tanken</b><small data-i18n="tankenS">vom Kanister ins Modell</small></span></button>
+      <button class="btn btn-rot gross" id="btnDefuel" onclick="confirmStart('defuel')"><svg viewBox="0 0 60 44" aria-hidden="true"><path d="M58 15 H26 V2 L2 22 L26 42 V29 H58Z" fill="#FFC15E"/></svg><span><b data-i18n="leeren">Leeren</b><small data-i18n="leerenS">zurück in den Kanister</small></span></button>
+      <div class="zweier">
+        <button class="btn" id="btnSuck" onclick="confirmStart('suckback')" data-i18n="schlLeer">Schlauch leeren</button>
+        <button class="btn" id="btnManual" onclick="sendCmd('manual')" data-i18n="handB">Handbetrieb</button>
+        <button class="btn" id="btnProfiles" onclick="showProfileSelect()" data-i18n="andMod">Anderes Modell</button>
+        <button class="btn" id="btnWizard" onclick="showWizard()" data-i18n="neuMod">Neues Modell</button>
+        <button class="btn" onclick="editProfile(currentProfileIdx)" data-i18n="einst">Einstellungen</button>
+        <button class="btn" onclick="showView('einst')"><span data-i18n="mehr">Mehr</span> <span id="wifiBadge" class="punkt" hidden></span></button>
+      </div>
+      <p class="hilfe" data-i18n="nfcTipp">NFC-Chip am Modell? Handy dranhalten, dann ist das richtige Modell gewählt.</p>
+    </section>
+
+    <section id="pCheck" class="pan" hidden>
+      <div class="scroll">
+        <h2 id="confirmTitle">Sieht es bei dir so aus?</h2>
+        <ol id="chkL"></ol>
+        <div id="confirmNoteWarn" class="notiz" hidden><b data-i18n="notiz">Deine Notiz:</b> <span id="confirmNoteText"></span></div>
+      </div>
+      <button class="btn btn-gold hoch" id="confirmYes" onclick="confirmYes()">Ja, jetzt tanken</button>
+      <button class="btn" id="confirmCancel" onclick="confirmNo()" data-i18n="neinZ">Nein, zurück</button>
+    </section>
+
+    <section id="pRun" class="pan" hidden>
+      <div class="scroll">
+        <div id="runStops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h2 id="runT" role="status"></h2><p id="runS"></p>
+        <div class="zweier">
+          <div class="karte"><h4 data-i18n="gepumpt">Gepumpt</h4><div id="odo" role="img"></div><small id="odoS">Milliliter</small></div>
+          <div class="karte"><h4 data-i18n="tempo">Tempo</h4><div class="stell"><button class="rund" id="spdMinus" onclick="speedStep(-10)" data-i18n-aria="langs">−</button><button id="runSpd" onclick="showSpeedPopup()" data-i18n-title="tempo">0</button><button class="rund" id="spdPlus" onclick="speedStep(10)" data-i18n-aria="schn">+</button></div><small data-i18n="von255">von 255</small></div>
+        </div>
+        <button class="link" onclick="showView('diag')" data-i18n="messw">Messwerte ansehen</button>
+      </div>
+      <button class="stopp" id="btnStop" onclick="sendCmd('stop')" data-i18n="stoppGr">STOPP</button>
+    </section>
+
+    <section id="pEnd" class="pan" hidden>
+      <div class="scroll">
+        <div class="etitel"><span id="endIcon" class="eicon"></span><h2 id="endT" role="status"></h2></div>
+        <p id="endS"></p><p id="endMl"></p><ol id="endL"></ol>
+      </div>
+      <button class="btn btn-rot hoch" id="endDrain" onclick="confirmStart('defuel')" data-i18n="modLeer">Modell leeren</button>
+      <button class="btn" onclick="endeZu()" data-i18n="zStart">Zum Start</button>
+    </section>
+
+    <section id="pEmg" class="pan scroll" role="alert" hidden>
+      <div class="etitel"><span class="eicon err">!</span><h2 data-i18n="emgT">Notaus ist gedrückt</h2></div>
+      <p data-i18n="emgS"></p>
+    </section>
+  </main>
+
+  <!-- ═══ Einstellungen ═══ -->
+  <main id="viewSet" class="pult" hidden>
+    <div id="setTabs" role="tablist"></div>
+    <div id="setScroll" class="scroll">
+      <div id="tab0">
+        <label class="feld-t oben"><span data-i18n="fName">Name des Modells</span><input type="text" id="wizName" maxlength="31" data-i18n-ph="phName"></label>
+        <label class="feld-t oben"><span data-i18n="fDesc">Beschreibung</span><input type="text" id="wizDesc" maxlength="63" data-i18n-ph="h102"></label>
+        <h4 data-i18n="fTank">Tank</h4><div id="tankWahl" class="zweier"></div>
+        <div id="zeilen0"></div>
+        <h4 data-i18n="fSprit">Sprit</h4><div id="spritWahl" class="zweier"></div>
+        <label class="feld-t oben"><span data-i18n="fNotes">Notizen</span><textarea id="wizNotes" rows="3" maxlength="127" data-i18n-ph="h101"></textarea><small data-i18n="fNotesH"></small></label>
+        <label class="feld-t oben"><span data-i18n="fNfc">NFC-Chip</span><input type="text" id="wizNFC" maxlength="63" data-i18n-ph="h103"></label>
+        <button type="button" id="pNFC" class="link" onclick="copyNFC()"></button><p class="hilfe" data-i18n="fNfcH"></p>
+        <details><summary data-i18n="bildT">Bild und Farben</summary><div id="lookSet"></div></details>
+      </div>
+      <div id="tab1" hidden><h4 data-i18n="fLen"></h4><div id="lenWahl" class="dreier"></div><p class="hilfe" data-i18n="x05"></p><p data-i18n="th1"></p><div id="zeilen1"></div></div>
+      <div id="tab2" hidden><p data-i18n="th2"></p><div id="zeilen2"></div></div>
+      <div id="tab3" hidden><p data-i18n="th3"></p><div id="zeilen3"></div>
+        <div data-tank="0"><p id="foilWert" class="hilfe"></p><button type="button" class="btn" id="foilBtn" onclick="showTeach()" data-i18n="ftT">Foliensensor einlernen</button></div></div>
+      <div id="tab4" hidden><p data-tank="0" data-i18n="th4"></p><p data-tank="1" data-i18n="nurB"></p><div id="zeilen4"></div></div>
+      <div id="tab5" hidden><p data-i18n="th5"></p><div id="zeilen5"></div></div>
+      <!-- Werte ohne eigene Zeile: werden unveraendert mitgespeichert -->
+      <input type="hidden" id="wizTankType"><input type="hidden" id="wizMedium"><input type="hidden" id="wizHoseLen"><input type="hidden" id="wizMaxPFoil"><input type="hidden" id="wizAirExtPct"><input type="hidden" id="wizCycPauseE">
+    </div>
+    <div class="fuss"><button class="btn" onclick="setZurueck()" data-i18n="zurueck">Zurück</button><button class="btn btn-gold" id="setSpeich" onclick="wizSave()" data-i18n="speich">Speichern</button></div>
+  </main>
+
+  <!-- ═══ Neues Modell ═══ -->
+  <main id="viewNew" class="pult" hidden>
+    <div><small id="neuNr"></small><h2 id="neuT"></h2></div>
+    <div id="neuBody" class="scroll"></div>
+    <div class="fuss"><button class="btn" onclick="neuZurueck()" data-i18n="zurueck">Zurück</button><button class="btn btn-gold" id="neuWeiter" onclick="neuVor()">Weiter</button></div>
+  </main>
+
+  <!-- ═══ Modell-Liste ═══ -->
+  <main id="viewList" class="pult" hidden>
+    <h2 data-i18n="andMod">Anderes Modell</h2>
+    <div id="profileList" class="scroll"></div>
+    <div class="fuss"><button class="btn" onclick="showView('betrieb')" data-i18n="zurueck">Zurück</button><button class="btn btn-gold" onclick="showWizard()" data-i18n="neuMod">Neues Modell</button></div>
+  </main>
+
+  <!-- ═══ Mehr ═══ -->
+  <main id="viewEinst" class="pult" hidden>
+    <h2 data-i18n="mehr">Mehr</h2>
+    <div class="scroll"><div class="zweier mehrG">
+      <button class="btn" onclick="introStart(true)"><b data-i18n="inMehr">So geht's</b><small data-i18n="inMehrS"></small></button>
+      <button class="btn" onclick="showView('diag')"><b data-i18n="v03">Diagnose</b><small data-i18n="mDiagS"></small></button>
+      <button class="btn" id="btnNotes" onclick="showNotesOverview()"><b><span data-i18n="fNotes">Notizen</span> <span id="notesBadge" class="punkt" hidden>0</span></b><small data-i18n="mNotS"></small></button>
+      <button class="btn" onclick="showLang()"><b data-i18n="mLang">Sprache und Ton</b><small data-i18n="mLangS"></small></button>
+      <button class="btn" onclick="showTeach()"><b data-i18n="h013">Foliensensor</b><small data-i18n="mFoilS"></small></button>
+      <button class="btn" onclick="showCalibration()"><b data-i18n="h106">Kalibrierung</b><small data-i18n="mCalS"></small></button>
+      <button class="btn" onclick="showImportExport()"><b data-i18n="h105">Import/Export</b><small data-i18n="mImpS"></small></button>
+      <button class="btn" id="btnWifi" onclick="showWifiConfig()"><b><span data-i18n="h068">Heim-WLAN</span> <span id="wifiBadge2" class="punkt" hidden></span></b><small data-i18n="mWlanS"></small></button>
+      <button class="btn" onclick="location.href='/upload-page'"><b data-i18n="mUpd">Update-Datei</b><small data-i18n="mUpdS"></small></button>
+      <button class="btn" id="btnInfo" onclick="showSystemInfo()"><b data-i18n="h054">Systeminfo</b><small data-i18n="mInfS"></small></button>
+      <button class="btn" id="btnRestart" onclick="confirmRestart()"><b data-i18n="h109">Neustart</b></button>
+      <button class="btn btn-rot" onclick="geraetAus()"><b data-i18n="mAus">Ausschalten</b></button>
+    </div></div>
+    <div class="fuss"><button class="btn" onclick="showView('betrieb')" data-i18n="zurueck">Zurück</button></div>
+  </main>
+
+  <!-- ═══ Diagnose ═══ -->
+  <main id="viewDiag" class="pult" hidden>
+    <h2 data-i18n="v03">Diagnose</h2>
+    <div class="scroll">
+      <div class="zweier"><button class="btn an" id="chartRun0" onclick="showPresLog(0)" data-i18n="h118">Letzte Tankung</button><button class="btn" id="chartRun1" onclick="showPresLog(1)" data-i18n="h119">Vorherige</button></div>
+      <div class="rahmen"><canvas id="presChart" width="680" height="400" role="img" data-i18n-aria="h116"></canvas>
+        <div class="legende"><span class="l1" data-i18n="h001">Druck</span><span class="l2" data-i18n="lgFlow">Durchfluss</span><span class="l3" data-i18n="lgBase">Grundwert</span><span class="l4" data-i18n="lgLuft">Luft abgesaugt</span></div></div>
+      <button class="link" onclick="loadPresLog()" data-i18n="h017">Laden</button>
+      <dl id="werte">
+        <div><dt data-i18n="zust"></dt><dd id="lvState">--</dd></div>
+        <div><dt data-i18n="h001"></dt><dd id="lvPressure">--</dd></div>
+        <div><dt data-i18n="h023"></dt><dd id="lvPresRise">--</dd></div>
+        <div><dt data-i18n="h024"></dt><dd id="lvPresBase">--</dd></div>
+        <div><dt data-i18n="h022"></dt><dd id="lvPresRawV">--</dd></div>
+        <div><dt data-i18n="h002"></dt><dd id="lvFlowP">--</dd></div>
+        <div><dt data-i18n="h027"></dt><dd id="lvFlowR">--</dd></div>
+        <div><dt data-i18n="h029"></dt><dd id="lvCurrent">--</dd></div>
+        <div><dt data-i18n="h030"></dt><dd id="lvPump">--</dd></div>
+        <div><dt data-i18n="h003"></dt><dd id="lvTempM">--</dd></div>
+        <div><dt data-i18n="h028"></dt><dd id="lvTempMed">--</dd></div>
+        <div><dt data-i18n="x09"></dt><dd id="lvFoil">--</dd></div>
+        <div><dt data-i18n="h004"></dt><dd id="lvBatV">--</dd></div>
+        <div><dt data-i18n="h025"></dt><dd id="lvLoop">--</dd></div>
+        <div class="lang"><dt data-i18n="h026"></dt><dd id="lvSec">--</dd></div>
+      </dl>
+    </div>
+    <div class="fuss"><button class="btn" onclick="showView(_run?'betrieb':'einst')" data-i18n="zurueck">Zurück</button></div>
+  </main>
+
+  <!-- ═══ Foliensensor einlernen ═══ -->
+  <main id="viewTeach" class="pult" hidden>
+    <h2 data-i18n="ftT">Foliensensor einlernen</h2>
+    <div class="scroll">
+      <p class="hilfe" data-i18n="ftS"></p>
+      <svg class="breit" viewBox="0 0 350 170" aria-hidden="true"><path d="M20 126 H330 V138 H20Z" fill="#8C5A2B"/><path d="M20 126 H330" stroke="#EFCB78" stroke-width="2"/><path id="ftBag" fill="url(#fuel)" stroke="#F7EFDC" stroke-width="4" d=""/><g id="ftPad"><path d="M205 10 C250 -2 280 -8 330 2" fill="none" stroke="#C9302A" stroke-width="4"/><rect x="145" y="2" width="62" height="16" rx="7" fill="#FF9A2E" stroke="#2A1B0C" stroke-width="2"/></g><rect x="3" y="148" width="344" height="18" rx="5" fill="#0B1410" stroke="#B8862F" stroke-width="2"/><rect id="ftBar" x="4" y="150" width="0" height="14" rx="4" fill="#FF9A2E"/></svg>
+      <div class="zahl" id="ftWert"></div>
+      <ol><li data-i18n="ft1"></li><li data-i18n="ft2"></li><li data-i18n="ft3"></li></ol>
+      <p id="ftMod"></p><p id="ftGel"></p><p id="ftAus" class="notiz" data-i18n="ftAus" hidden></p>
+    </div>
+    <div class="fuss"><button class="btn" onclick="showView('betrieb')" data-i18n="zurueck">Zurück</button><button class="btn btn-gold" onclick="foilTeach()" data-i18n="ftBtn">Das ist voll</button></div>
+  </main>
+</div>
+
+<!-- STOPP auf jeder Seite und ueber jedem Fenster, solange gepumpt wird -->
+<div id="intro" role="dialog" aria-modal="true" aria-labelledby="introT" hidden><div class="intro-in">
+    <div id="introBild"><svg id="i_ein" viewBox="0 0 400 380" aria-hidden="true"><g class="i-zoom">
+      <rect width="400" height="380" fill="#7FA2BC"/><path d="M0 318 H400 V380 H0Z" fill="#8C5A2B"/><path d="M0 318 H400" stroke="#EFCB78" stroke-width="3"/>
+      <path d="M0 158 H130 V306 H0Z" fill="url(#case)" stroke="#6C7688"/><path d="M0 206 H120 M0 254 H120" stroke="#9BA5B5"/><path d="M0 70 H120 M0 82 H120" stroke="#8E99AA" stroke-width="6"/>
+      <path d="M206 54 L262 82 V112 L246 108 L212 92Z" fill="#DDE2EA" stroke="#7C879A"/>
+      <path d="M88 82 C86 36 122 14 156 14 C198 14 218 46 214 86 C210 142 238 180 296 230 V288 C272 336 184 344 126 316 L112 296 Z" fill="url(#cheek)" stroke="#6C7688" stroke-width="2"/>
+      <circle cx="170" cy="44" r="13" fill="#5B6978" stroke="#2B333A" stroke-width="3"/><circle cx="170" cy="44" r="4" fill="#DDE2EA"/>
+      <g fill="#C9A24A" stroke="#5F4A1C"><circle cx="124" cy="150" r="4.5"/><circle cx="198" cy="140" r="4.5"/><circle cx="136" cy="286" r="4.5"/><circle cx="222" cy="280" r="4.5"/></g>
+      <rect x="126" y="180" width="118" height="80" fill="#F1F3F6" stroke="#7C879A" stroke-width="2"/><path d="M126 180 H244 L238 187 H132 V254 L126 260Z" fill="#AEB7C4"/>
+      <path d="M150 226 V218 H208 V211" fill="none" stroke="#1A222E" stroke-width="2"/>
+      <g font-weight="800" font-size="13" text-anchor="middle" fill="#1A222E"><text x="176" y="202">0</text><circle class="i-an" cx="208" cy="202" r="8.5" fill="#5FC22E"/><text x="208" y="206.5">1</text></g>
+      <path d="M147 230 H194 L203 236 V247 L194 253 H147Z" fill="#E8A916" stroke="#8A5F08" stroke-width="1.5"/><g fill="#7A5206"><circle cx="162" cy="241.5" r="6"/><circle cx="184" cy="241.5" r="6"/></g><g fill="#F6D883"><circle cx="162" cy="241.5" r="2.5"/><circle cx="184" cy="241.5" r="2.5"/></g>
+      <g fill="#8E979F" stroke="#4B5763"><circle cx="140" cy="241" r="4"/><circle cx="210" cy="241" r="4"/></g><rect x="218" y="241" width="19" height="7" rx="3.5" fill="#1A1E22"/><circle cx="222" cy="231" r="2" fill="#1A1E22"/><circle cx="233" cy="231" r="2" fill="#1A1E22"/>
+      <circle cx="176" cy="219" r="5.5" fill="#3C4650"/><g class="i-heb"><path d="M176 219 V208" stroke="#4B5763" stroke-width="4"/><circle cx="176" cy="207" r="4.5" fill="#11161D" stroke="#5B6978"/></g>
+      <g class="i-fin"><path d="M168 200 C176 202 176 214 168 217 C140 227 116 240 60 272 L38 238 C90 218 130 202 156 199 Q163 198 168 200Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M170 202 C174 205 174 211 170 214 C164 214 161 205 165 202Z" fill="#F6D3C2"/></g>
+    </g></svg>
+    <svg id="i_saug" viewBox="0 0 400 380" aria-hidden="true" hidden><use href="#anl"/><ellipse class="i-ziel" cx="228" cy="140" rx="30" ry="19" transform="rotate(-27 228 140)" fill="none" stroke="#FF9A2E" stroke-width="5"/>
+      <g transform="translate(190 170) skewY(8)"><g transform="translate(74 -1)"><g class="i-hand"><path d="M46 -8 C50 -30 76 -34 96 -26 C130 -30 170 -10 260 20 L300 120 H190 C150 96 110 70 92 58 C70 50 52 20 46 -8Z" fill="#D8967A" stroke="#8A5138" stroke-width="1.5"/></g><g class="i-st"><g fill="none" stroke-linecap="round"><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#8C7A4E" stroke-width="7"/><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#E9DDB4" stroke-width="4"/></g><rect x="-25" y="6" width="30" height="7" rx="2" fill="#11161D"/><rect x="-25" y="20" width="30" height="7" rx="2" fill="#11161D"/><rect y="0" width="92" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H88 L92 2 V10 H0Z" fill="#F7F8FA" stroke="#8E99AA"/><g fill="#F2C200"><path d="M4 -5 H20 L16 1Z M4 9 H20 L16 3Z"/><path d="M26 -5 H31 V9 H26Z"/><path d="M36 -5 H41 V9 H36Z"/><path d="M46 -5 H51 V9 H46Z"/><path d="M56 -5 H61 V9 H56Z"/><path d="M66 -5 H71 V9 H66Z"/><path d="M76 -5 H81 V9 H76Z"/><path d="M86 -5 H91 V9 H86Z"/></g><ellipse cx="91" cy="18" rx="3" ry="14" fill="#2F7DCB"/></g><g class="i-hand"><path d="M190 120 C150 96 110 86 84 64 C62 56 46 44 40 32 C38 22 48 18 58 22 C76 30 96 34 112 36 C150 36 200 30 260 30 L300 120Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M42 30 C44 23 52 22 58 25 C60 31 56 36 50 36 C46 36 43 34 42 30Z" fill="#F6D3C2"/></g></g><rect y="0" width="74" height="33" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H66 L74 3 V8 H0Z" fill="#F4F6FA" stroke="#8E99AA"/><ellipse cx="73" cy="17.5" rx="3.5" ry="13.5" fill="#AEB7C4"/><g fill="#DDE2EA" stroke="#98A2B3" stroke-width="1.5"><circle cx="13" cy="1" r="3.8"/><circle cx="26" cy="1" r="3.8"/><circle cx="39" cy="1" r="3.8"/><circle cx="52" cy="1" r="3.8"/></g><path d="M57 -6 L69 1 L57 8Z" fill="#F2C200" stroke="#5A3A08" stroke-width=".8"/></g><g transform="translate(140 252) skewY(8)"><rect y="0" width="78" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H70 L78 3 V8 H0Z" fill="#F4F6FA" stroke="#8E99AA"/><ellipse cx="77" cy="18.5" rx="3.5" ry="14.5" fill="#AEB7C4"/><g fill="#DDE2EA" stroke="#98A2B3" stroke-width="1.5"><circle cx="13" cy="1" r="3.8"/><circle cx="26" cy="1" r="3.8"/><circle cx="39" cy="1" r="3.8"/><circle cx="52" cy="1" r="3.8"/></g><path d="M61 -6 L73 1 L61 8Z" fill="#C9302A" stroke="#5A3A08" stroke-width=".8"/></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_druck" viewBox="0 0 400 380" aria-hidden="true" hidden><use href="#anl"/><g transform="translate(190 170) skewY(8)"><g transform="translate(74 -1)"><g fill="none" stroke-linecap="round"><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#8C7A4E" stroke-width="7"/><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#E9DDB4" stroke-width="4"/></g><rect x="-25" y="6" width="30" height="7" rx="2" fill="#11161D"/><rect x="-25" y="20" width="30" height="7" rx="2" fill="#11161D"/><rect y="0" width="92" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H88 L92 2 V10 H0Z" fill="#F7F8FA" stroke="#8E99AA"/><g fill="#F2C200"><path d="M4 -5 H20 L16 1Z M4 9 H20 L16 3Z"/><path d="M26 -5 H31 V9 H26Z"/><path d="M36 -5 H41 V9 H36Z"/><path d="M46 -5 H51 V9 H46Z"/><path d="M56 -5 H61 V9 H56Z"/><path d="M66 -5 H71 V9 H66Z"/><path d="M76 -5 H81 V9 H76Z"/><path d="M86 -5 H91 V9 H86Z"/></g><ellipse cx="91" cy="18" rx="3" ry="14" fill="#2F7DCB"/></g><rect y="0" width="74" height="33" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H66 L74 3 V8 H0Z" fill="#F4F6FA" stroke="#8E99AA"/><ellipse cx="73" cy="17.5" rx="3.5" ry="13.5" fill="#AEB7C4"/><g fill="#DDE2EA" stroke="#98A2B3" stroke-width="1.5"><circle cx="13" cy="1" r="3.8"/><circle cx="26" cy="1" r="3.8"/><circle cx="39" cy="1" r="3.8"/><circle cx="52" cy="1" r="3.8"/></g><path d="M57 -6 L69 1 L57 8Z" fill="#F2C200" stroke="#5A3A08" stroke-width=".8"/></g><ellipse class="i-ziel" cx="148" cy="204" rx="50" ry="24" transform="rotate(-27 148 204)" fill="none" stroke="#FF9A2E" stroke-width="5"/>
+      <g transform="translate(140 252) skewY(8)"><g transform="translate(78 -1)"><g class="i-hand"><path d="M46 -8 C50 -30 76 -34 96 -26 C130 -30 170 -10 260 20 L300 120 H190 C150 96 110 70 92 58 C70 50 52 20 46 -8Z" fill="#D8967A" stroke="#8A5138" stroke-width="1.5"/></g><g class="i-st"><g fill="none" stroke-linecap="round"><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#8C7A4E" stroke-width="7"/><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#E9DDB4" stroke-width="4"/></g><rect x="-25" y="6" width="30" height="7" rx="2" fill="#11161D"/><rect x="-25" y="20" width="30" height="7" rx="2" fill="#11161D"/><rect y="0" width="92" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H88 L92 2 V10 H0Z" fill="#F7F8FA" stroke="#8E99AA"/><g fill="#C9302A"><path d="M4 -5 H20 L16 1Z M4 9 H20 L16 3Z"/><path d="M26 -5 H31 V9 H26Z"/><path d="M36 -5 H41 V9 H36Z"/><path d="M46 -5 H51 V9 H46Z"/><path d="M56 -5 H61 V9 H56Z"/><path d="M66 -5 H71 V9 H66Z"/><path d="M76 -5 H81 V9 H76Z"/><path d="M86 -5 H91 V9 H86Z"/></g><ellipse cx="91" cy="18" rx="3" ry="14" fill="#2F7DCB"/></g><g class="i-hand"><path d="M190 120 C150 96 110 86 84 64 C62 56 46 44 40 32 C38 22 48 18 58 22 C76 30 96 34 112 36 C150 36 200 30 260 30 L300 120Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M42 30 C44 23 52 22 58 25 C60 31 56 36 50 36 C46 36 43 34 42 30Z" fill="#F6D3C2"/></g></g><rect y="0" width="78" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H70 L78 3 V8 H0Z" fill="#F4F6FA" stroke="#8E99AA"/><ellipse cx="77" cy="18.5" rx="3.5" ry="14.5" fill="#AEB7C4"/><g fill="#DDE2EA" stroke="#98A2B3" stroke-width="1.5"><circle cx="13" cy="1" r="3.8"/><circle cx="26" cy="1" r="3.8"/><circle cx="39" cy="1" r="3.8"/><circle cx="52" cy="1" r="3.8"/></g><path d="M61 -6 L73 1 L61 8Z" fill="#C9302A" stroke="#5A3A08" stroke-width=".8"/></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_modell" viewBox="0 0 400 380" aria-hidden="true" hidden><rect x="-90" width="580" height="380" fill="#7FA2BC"/><path d="M-90 214 H490 V380 H-90Z" fill="#7FA35C"/><path d="M-90 238 H490 V380 H-90Z" fill="#B7BCBE"/>
+      <ellipse cx="170" cy="258" rx="260" ry="8" opacity=".25"/><g transform="translate(-340 -130) scale(2)" color="#FFFFFF" fill="#C9302A"><use href="#m_jet"/></g>
+      <rect x="38" y="98" width="100" height="66" rx="8" fill="#111A28" stroke="#8398B4" stroke-width="2"/>
+      <ellipse class="i-ziel" cx="88" cy="131" rx="66" ry="46" fill="none" stroke="#FF9A2E" stroke-width="5"/>
+      <g transform="translate(52 116)"><g transform="translate(70 -1)"><g class="i-hand"><path d="M46 -8 C50 -30 76 -34 96 -26 C130 -30 170 -10 260 20 L300 120 H190 C150 96 110 70 92 58 C70 50 52 20 46 -8Z" fill="#D8967A" stroke="#8A5138" stroke-width="1.5"/></g><g class="i-st"><g fill="none" stroke-linecap="round"><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#8C7A4E" stroke-width="7"/><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#E9DDB4" stroke-width="4"/></g><rect x="-25" y="6" width="30" height="7" rx="2" fill="#11161D"/><rect x="-25" y="20" width="30" height="7" rx="2" fill="#11161D"/><rect y="0" width="92" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H88 L92 2 V10 H0Z" fill="#F7F8FA" stroke="#8E99AA"/><g fill="#C9302A"><path d="M4 -5 H20 L16 1Z M4 9 H20 L16 3Z"/><path d="M26 -5 H31 V9 H26Z"/><path d="M36 -5 H41 V9 H36Z"/><path d="M46 -5 H51 V9 H46Z"/><path d="M56 -5 H61 V9 H56Z"/><path d="M66 -5 H71 V9 H66Z"/><path d="M76 -5 H81 V9 H76Z"/><path d="M86 -5 H91 V9 H86Z"/></g><ellipse cx="91" cy="18" rx="3" ry="14" fill="#2F7DCB"/></g><g class="i-hand"><path d="M190 120 C150 96 110 86 84 64 C62 56 46 44 40 32 C38 22 48 18 58 22 C76 30 96 34 112 36 C150 36 200 30 260 30 L300 120Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M42 30 C44 23 52 22 58 25 C60 31 56 36 50 36 C46 36 43 34 42 30Z" fill="#F6D3C2"/></g></g><rect width="70" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H62 L70 3 V8 H0Z" fill="#F4F6FA" stroke="#8E99AA"/><ellipse cx="69" cy="18" rx="3.5" ry="14" fill="#AEB7C4"/><path d="M48 -6 L62 1 L48 8Z" fill="#C9302A" stroke="#5A3A08" stroke-width=".8"/></g>
+      <g transform="translate(10 272)"><rect width="250" height="98" rx="12" fill="#F7EFDC" stroke="#8A5F08" stroke-width="2"/><g transform="translate(2 -7) scale(.33)" color="#FFFFFF" fill="#C9302A"><use href="#m_jet"/></g>
+        <path d="M60 54 V80 H152" fill="none" stroke="#5B6978" stroke-width="7" stroke-linejoin="round"/><path d="M60 54 V80 H152" fill="none" stroke="#E9DDB4" stroke-width="4" stroke-linejoin="round"/>
+        <g transform="translate(333 -149) scale(-.8 .8)"><use href="#anlKl"/></g><rect x="147" y="73" width="11" height="14" rx="2" fill="#C9302A" stroke="#3A2A14"/><rect x="53" y="46" width="14" height="11" rx="2" fill="#C9302A" stroke="#3A2A14"/><circle class="i-ziel" cx="60" cy="51" r="14" fill="none" stroke="#FF9A2E" stroke-width="4"/></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_kan" viewBox="0 0 400 380" aria-hidden="true" hidden><rect x="-90" width="580" height="380" fill="#7FA2BC"/><path d="M-90 150 H490 V380 H-90Z" fill="#7FA35C"/>
+      <path d="M22 222 Q26 176 84 170 H300 Q360 176 364 222 L356 400 H30Z" fill="#E3E7EA" stroke="#8E99AA" stroke-width="2"/><path d="M26 304 Q190 326 361 304 L356 400 H30Z" fill="#E77A8B" opacity=".85"/><path d="M26 304 Q190 326 361 304" fill="none" stroke="#C94F63" stroke-width="2"/>
+      <path d="M34 218 Q40 184 88 178 H298 Q344 184 352 218 Q300 246 190 246 Q86 246 34 218Z" fill="#F7F8FA" stroke="#C3C9D0" stroke-width="1.5"/>
+      <path d="M62 214 C66 180 82 168 104 168 H128 C150 168 162 182 166 206" fill="none" stroke="#98A2B3" stroke-width="17" stroke-linecap="round"/><path d="M62 214 C66 180 82 168 104 168 H128 C150 168 162 182 166 206" fill="none" stroke="#F4F6FA" stroke-width="13.5" stroke-linecap="round"/>
+      <path d="M186 184 V214 A64 24 0 0 0 314 214 V184Z" fill="#B81C1C" stroke="#7A1010" stroke-width="1.5"/><path d="M194 202 V222 M204 206 V228 M216 209 V232 M230 211 V235 M244 212 V236 M258 212 V236 M272 211 V235 M285 209 V232 M297 206 V228 M306 202 V222" stroke="#8E1414" stroke-width="2.5"/>
+      <ellipse cx="250" cy="184" rx="64" ry="24" fill="#E02B2B" stroke="#7A1010" stroke-width="1.5"/><ellipse cx="250" cy="182" rx="44" ry="15" fill="#F7F8FA" stroke="#98A2B3" stroke-width="1.5"/><g fill="#98A2B3"><circle cx="213" cy="182" r="2.2"/><circle cx="287" cy="182" r="2.2"/><circle cx="226" cy="192" r="2.2"/><circle cx="274" cy="192" r="2.2"/><circle cx="250" cy="194" r="2.2"/></g>
+      <g fill="#11161D" stroke="#3A4456"><rect x="232" y="142" width="13" height="40" rx="2.5"/><rect x="259" y="150" width="7.5" height="32" rx="2"/></g><g fill="#5B6978"><ellipse cx="238.5" cy="143.5" rx="4" ry="1.6"/><ellipse cx="262.7" cy="151.3" rx="2.2" ry="1.1"/></g>
+      <path class="i-drv" d="M213 180 C196 150 214 128 232 142" fill="none" stroke="#5B6978" stroke-width="1.8"/><path class="i-drn" d="M213 180 C200 150 168 164 160 196" fill="none" stroke="#5B6978" stroke-width="1.8"/>
+      <g class="i-kap"><rect x="226" y="122" width="48" height="66" rx="8" fill="url(#cheek)" stroke="#8E99AA" stroke-width="1.5"/><path d="M234 134 H252 M234 141 H252 M234 148 H252 M234 155 H252 M234 162 H252" stroke="#B4BDCA" stroke-width="2.5"/></g>
+      <path class="i-pf" d="M306 150 V96 M292 112 L306 94 L320 112" fill="none" stroke="#FF9A2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse class="i-ziel" cx="250" cy="166" rx="58" ry="38" fill="none" stroke="#FF9A2E" stroke-width="5"/>
+      <g class="i-khd"><g transform="translate(212 84)"><path d="M46 -8 C50 -30 76 -34 96 -26 C130 -30 170 -10 260 20 L300 120 H190 C150 96 110 70 92 58 C70 50 52 20 46 -8Z" fill="#D8967A" stroke="#8A5138" stroke-width="1.5"/></g></g><g class="i-kst"><g transform="translate(231 187) scale(1.25) rotate(-90)"><g fill="none" stroke-linecap="round"><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#8C7A4E" stroke-width="7"/><path d="M88 11 C140 6 190 4 330 -30 M88 23 C140 22 200 24 330 0" stroke="#E9DDB4" stroke-width="4"/></g><rect y="0" width="92" height="35" rx="5" fill="url(#case)" stroke="#6C7688" stroke-width="1.5"/><path d="M0 -6 H88 L92 2 V10 H0Z" fill="#F7F8FA" stroke="#8E99AA"/><g fill="#F2C200"><path d="M4 -5 H20 L16 1Z M4 9 H20 L16 3Z"/><path d="M26 -5 H31 V9 H26Z"/><path d="M36 -5 H41 V9 H36Z"/><path d="M46 -5 H51 V9 H46Z"/><path d="M56 -5 H61 V9 H56Z"/><path d="M66 -5 H71 V9 H66Z"/><path d="M76 -5 H81 V9 H76Z"/><path d="M86 -5 H91 V9 H86Z"/></g><ellipse cx="91" cy="18" rx="3" ry="14" fill="#2F7DCB"/></g></g><g class="i-khd"><g transform="translate(212 84)"><path d="M190 120 C150 96 110 86 84 64 C62 56 46 44 40 32 C38 22 48 18 58 22 C76 30 96 34 112 36 C150 36 200 30 260 30 L300 120Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/><path d="M42 30 C44 23 52 22 58 25 C60 31 56 36 50 36 C46 36 43 34 42 30Z" fill="#F6D3C2"/></g></g><g class="i-fluss" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff" stroke-width="13"><path d="M206 74 V128 M193 114 L206 129 L219 114"/><path d="M306 129 V76 M293 90 L306 75 L319 90"/></g><g stroke-width="7"><path d="M206 74 V128 M193 114 L206 129 L219 114" stroke="#D9730B"/><path d="M306 129 V76 M293 90 L306 75 L319 90" stroke="#1F6FD0"/></g></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_wlan" viewBox="0 0 400 380" aria-hidden="true" hidden><rect x="-90" width="580" height="380" fill="#7FA2BC"/><path d="M-90 250 H490 V380 H-90Z" fill="#B08A5C"/><path d="M-90 250 H490" stroke="#EFCB78" stroke-width="3"/>
+      <g transform="translate(112 28) scale(1.72)"><use href="#handy"/><rect width="100" height="200" fill="#E9ECF0"/><rect width="100" height="42" fill="#2F6BB5"/><g transform="translate(50 31) scale(1.15)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#fff"/></g><rect x="6" y="52" width="88" height="22" rx="4" fill="#fff"/><rect class="i-tapp" x="6" y="52" width="88" height="22" rx="4" fill="#CFE6C0"/><text x="11" y="66.5" font-size="8.6" font-weight="800" fill="#14202B">AI-Fuel-NFC</text><g transform="translate(87 68) scale(0.38)" fill="none" stroke="#14202B" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#14202B"/></g><path class="i-tapp" d="M69 63 L72 66.5 L77 59" fill="none" stroke="#3B7F1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="79" width="88" height="22" rx="4" fill="#fff"/><rect x="11" y="87" width="38" height="6" rx="3" fill="#C3C9D0"/><g transform="translate(87 95) scale(0.38)" fill="none" stroke="#9AA3AD" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#9AA3AD"/></g><rect x="6" y="106" width="88" height="22" rx="4" fill="#fff"/><rect x="11" y="114" width="38" height="6" rx="3" fill="#C3C9D0"/><g transform="translate(87 122) scale(0.38)" fill="none" stroke="#9AA3AD" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#9AA3AD"/></g><rect x="6" y="133" width="88" height="22" rx="4" fill="#fff"/><rect x="11" y="141" width="38" height="6" rx="3" fill="#C3C9D0"/><g transform="translate(87 149) scale(0.38)" fill="none" stroke="#9AA3AD" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#9AA3AD"/></g></g>
+      <g class="i-tipp"><g transform="translate(494 -118) scale(-1.35 1.35) rotate(28 170 208)"><use href="#fin"/></g></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_tag" viewBox="0 0 400 380" aria-hidden="true" hidden><rect x="-90" width="580" height="380" fill="#B08A5C"/>
+      <rect x="56" y="-10" width="288" height="330" rx="10" opacity=".28"/><rect x="50" y="-20" width="288" height="330" rx="10" fill="#F1F3F6" stroke="#8E99AA" stroke-width="1.5"/><path d="M50 -20 H338 V68 H50Z" fill="#D3DAE1" stroke="#8E99AA"/><rect x="104" y="-14" width="180" height="66" rx="3" fill="#BDEB1F" stroke="#7C879A" stroke-width="2"/><g font-family="monospace" font-size="17" fill="#3B5A0C"><path d="M118 8 H222 M118 24 H262 M118 40 H190" stroke="#5E8416" stroke-width="5" stroke-dasharray="7 4"/></g>
+      <path d="M38 -20 V290 Q38 306 54 306 M350 -20 V290 Q350 306 334 306" fill="none" stroke="#7C879A" stroke-width="11"/><path d="M38 -20 V290 Q38 306 54 306 M350 -20 V290 Q350 306 334 306" fill="none" stroke="#C9CFDA" stroke-width="8"/>
+      <circle cx="194" cy="118" r="38" fill="#B4BDCA"/><circle cx="194" cy="118" r="23" fill="#11161D" stroke="#3A4456" stroke-width="3"/><path d="M194 98 V108" stroke="#fff" stroke-width="2.5"/>
+      <circle cx="110" cy="232" r="40" fill="#F2C81E"/><circle cx="110" cy="232" r="29" fill="url(#mush)" stroke="#6E1015" stroke-width="2"/>
+      <circle cx="272" cy="222" r="38" fill="#F7F8FA" stroke="#98A2B3" stroke-width="2.5"/><g transform="translate(272 232) scale(1.25)" fill="none" stroke="#2F6BB5" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#2F6BB5"/></g>
+      <circle class="i-ziel" cx="272" cy="222" r="46" fill="none" stroke="#FF9A2E" stroke-width="5"/>
+      <g class="i-hdy"><path d="M400 330 C370 300 350 268 334 262 L330 300 L340 400 H420Z" fill="#D8967A" stroke="#8A5138" stroke-width="1.5"/>
+        <g transform="translate(217 214) scale(1.1)"><use href="#handy"/><rect width="100" height="200" fill="#1C2A38"/><g class="i-ban"><rect x="5" y="8" width="90" height="28" rx="7" fill="#F4F6FA"/><g transform="translate(18 28) scale(0.6)" fill="none" stroke="#2F6BB5" stroke-width="3" stroke-linecap="round"><path d="M-7 -6 A10 10 0 0 1 7 -6 M-13 -12 A18 18 0 0 1 13 -12"/><circle r="1.6" fill="#2F6BB5"/></g><text x="31" y="26" font-size="10" font-weight="700" fill="#14202B">192.168.4.1</text></g><g class="i-seite"><use href="#mini"/></g></g>
+        <path d="M208 330 C206 318 214 312 224 316 C236 322 238 340 236 356 L240 400 H196Z" fill="#E3A585" stroke="#8A5138" stroke-width="1.5"/></g>
+      <g class="i-well" fill="none" stroke="#2F6BB5" stroke-width="5" stroke-linecap="round"><path d="M252 192 A28 28 0 0 1 292 192"/><path d="M242 178 A44 44 0 0 1 302 178"/></g><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <svg id="i_start" viewBox="0 0 400 380" aria-hidden="true" hidden><rect x="-90" width="580" height="380" fill="#7FA2BC"/><path d="M-90 250 H490 V380 H-90Z" fill="#B08A5C"/><path d="M-90 250 H490" stroke="#EFCB78" stroke-width="3"/><g transform="translate(112 28) scale(1.72)"><use href="#handy"/><use href="#mini"/></g><g class="i-schnell"><g class="i-ok"><circle cx="356" cy="44" r="26" fill="#4E8A2B" stroke="#F7EFDC" stroke-width="3"/><path d="M344 45 L353 54 L369 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
+    <div class="intro-p" id="introP" aria-hidden="true"></div>
+    <h2 id="introT"></h2><p id="introS"></p>
+    <p class="intro-z"><button class="link" onclick="introEnde(true)" id="introNie" data-i18n="inNie">Nicht mehr zeigen</button><button type="button" class="link" onclick="musikSchalter()" id="introMus" aria-pressed="false"><span id="introMusI" aria-hidden="true">🔇</span> <span data-i18n="inMus">Musik</span></button></p>
+    <div class="fuss"><button class="btn" onclick="introEnde()" data-i18n="inUeb">Überspringen</button><button class="btn btn-gold" onclick="introWeiter()" id="introW"></button></div>
+</div></div>
+<div id="stopBar" hidden><button class="stopp" onclick="sendCmd('stop')" data-i18n="stoppGr">STOPP</button></div>
+
+<!-- ═══ Fenster ═══ -->
+<div class="modal" id="modalSysInfo"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="h054">Systeminfo</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body" id="sysInfoContent"></div></div></div>
+
+<div class="modal" id="modalImportExport"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="h055">Import / Export</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <button class="btn btn-gold" onclick="exportProfiles()" data-i18n="h056">Profile exportieren (JSON)</button><hr>
+  <label class="feld-t oben"><span data-i18n="w17">Profile importieren (JSON)</span><input type="file" id="importFile" accept=".json"></label>
+  <button class="btn" onclick="importProfiles()" data-i18n="h057">Profile importieren</button>
+</div></div></div>
+
+<div class="modal" id="modalNotesOverview"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="h058">Notizen</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body" id="notesOverviewContent"></div></div></div>
+
+<div class="modal" id="modalNoteEdit"><div class="modal-content" role="dialog"><div class="modal-header"><h3 id="noteEditTitle">Notiz</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <textarea id="noteEditText" rows="5" maxlength="127" data-i18n-ph="h096"></textarea>
+  <div class="reihe"><button class="btn btn-gold" onclick="saveNoteEdit()" data-i18n="h059">Speichern</button><button class="btn" onclick="clearNoteEdit()" data-i18n="h060">Löschen</button></div>
+</div></div></div>
+
+<div class="modal" id="modalSpeed"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="h062">Pumpengeschwindigkeit</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <div class="zahl" id="speedValue">150</div>
+  <input type="range" id="speedSlider" min="30" max="255" value="150" step="5" oninput="setT('speedValue',this.value)" data-i18n-aria="tempo">
+  <div class="enden"><span data-i18n="h063">30 (langsam)</span><span>255 (max)</span></div>
+  <button class="btn btn-gold" onclick="applySpeed()" data-i18n="h064">Geschwindigkeit setzen</button>
+</div></div></div>
+
+<div class="modal" id="modalLang"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="mLang">Sprache und Ton</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <div id="langBtns" class="zweier"></div>
+  <div class="zeile"><label for="speechToggle" data-i18n="spk">Ansagen vorlesen</label><span class="toggle-switch"><input type="checkbox" id="speechToggle" checked onchange="toggleSpeech()"><span class="toggle-slider"></span></span></div>
+</div></div></div>
+
+<div class="modal" id="modalWifi"><div class="modal-content" role="dialog"><div class="modal-header"><h3 id="wifiTitle" data-i18n="h068">Heim-WLAN</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <div class="zeile"><label for="wifiStaEn"><span data-i18n="h084">Heim-WLAN im Dauerbetrieb aktiv</span></label><span class="toggle-switch"><input type="checkbox" id="wifiStaEn" onchange="updateWifiUI()"><span class="toggle-slider"></span></span></div>
+  <p class="hilfe" data-i18n="h069"></p>
+  <div id="wifiFields">
+    <h4 data-i18n="w29">Verfügbare Netzwerke</h4>
+    <button class="btn" onclick="scanWifi()" id="btnScanWifi" data-i18n="h117">Netzwerke suchen</button>
+    <div id="wifiScanResults"></div>
+    <label class="feld-t oben"><span data-i18n="w20">SSID (Netzwerkname)</span><input type="text" id="wifiSsid" maxlength="32" autocapitalize="off" autocorrect="off" data-i18n-ph="h095"></label>
+    <label class="feld-t oben"><span data-i18n="w15">Passwort</span><input type="password" id="wifiPass" maxlength="64" data-i18n-ph="h097"></label>
+    <button type="button" class="link" onclick="togglePassVis()" data-i18n="pwZeig">Passwort zeigen</button>
+  </div>
+  <div id="wifiStatusBox" class="wifi-status" style="display:none"></div>
+  <div class="reihe"><button class="btn btn-gold btn-fuel" onclick="saveWifiConfig()" data-i18n="h070">Speichern &amp; Verbinden</button><button class="btn" onclick="closeModal('modalWifi')" data-i18n="h071">Schließen</button></div>
+  <hr><h4 data-i18n="h072">Updates</h4>
+  <p class="hilfe" data-i18n-html="h088"></p>
+  <label class="feld-t oben"><span data-i18n="w28">Eigene Update-Adresse (normal leer lassen)</span><input type="text" id="updUrl" maxlength="96" autocapitalize="off" autocorrect="off" placeholder="http://192.168.1.50/aifuel"></label>
+  <div class="zeile"><label for="staUpdOnly"><span data-i18n="h085">Nach der Prüfung sofort zurück auf AP (empfohlen)</span></label><span class="toggle-switch"><input type="checkbox" id="staUpdOnly" checked onchange="toggleStaUpdOnly()"><span class="toggle-slider"></span></span></div>
+  <p id="updInfo"></p>
+  <div class="reihe"><button class="btn" onclick="saveUpdUrl()" data-i18n="h073">Adresse speichern</button><button class="btn" onclick="updCheck()" data-i18n="h074">Update prüfen</button></div>
+  <button class="btn btn-gold" id="btnUpdRun" style="display:none" onclick="updRun()" data-i18n="updNow">Jetzt installieren</button>
+  <hr><button class="btn" onclick="wlanWeg()" data-i18n="wlanWeg">WLAN-Daten löschen</button>
+</div></div></div>
+
+<div class="modal" id="modalCalibrate"><div class="modal-content" role="dialog"><div class="modal-header"><h3 data-i18n="h075">Kalibrierung</h3><button type="button" class="modal-close" data-i18n-aria="h071">✕</button></div><div class="modal-body">
+  <h4 data-i18n="h076">Durchfluss-Kalibrierung</h4><p class="hilfe" data-i18n-html="h089"></p>
+  <label class="feld-t oben"><span data-i18n="w02"></span><input type="number" inputmode="decimal" id="calDisplayed" min="1" data-i18n-ph="h098"></label>
+  <label class="feld-t oben"><span data-i18n="w27"></span><input type="number" inputmode="decimal" id="calActual" min="1" data-i18n-ph="h099"></label>
+  <div id="calResult" class="notiz" style="display:none"></div>
+  <button class="btn btn-gold" onclick="applyFlowCal()" data-i18n="h077">Kalibrieren</button>
+  <hr><h4 data-i18n="h078">Faktor direkt setzen</h4>
+  <label class="feld-t oben"><span><span data-i18n="h086"></span> <span id="calFactorInfo">2.00</span>)</span><input type="number" inputmode="decimal" id="calFactor" step="0.01" min="0.1" max="10" value="2.0"></label>
+  <button class="btn" onclick="setFlowCalDirect()" data-i18n="h079">Betanken-Faktor speichern</button>
+  <label class="feld-t oben"><span><span data-i18n="h087"></span> <span id="calFactorDefInfo">2.00</span>)</span><input type="number" inputmode="decimal" id="calFactorDefuel" step="0.01" min="0.1" max="10" value="2.0"></label>
+  <button class="btn" onclick="setFlowCalDefDirect()" data-i18n="h080">Enttanken-Faktor speichern</button><p class="hilfe" data-i18n="h081"></p>
+  <hr><h4 data-i18n="h082">Drucksensor</h4>
+  <label class="feld-t oben"><span data-i18n="w24"></span><input type="number" inputmode="decimal" id="calPresScale" step="0.01" min="0" value="0"></label>
+  <label class="feld-t oben"><span data-i18n="w14"></span><input type="number" inputmode="decimal" id="calPresOff" step="0.01" min="0" value="0"></label>
+  <button class="btn" onclick="setPressCal()" data-i18n="h083">Drucksensor speichern</button>
+  <button class="btn" onclick="closeModal('modalCalibrate')" data-i18n="h071">Schließen</button>
+</div></div></div>
+
+<div class="modal" id="modalAsk"><div class="modal-content" role="alertdialog"><div class="modal-body"><p id="askText" class="frage"></p><div class="reihe"><button class="btn" onclick="closeModal('modalAsk')" data-i18n="nein">Nein</button><button class="btn btn-gold" id="askJa" onclick="frageJa()" data-i18n="ja">Ja</button></div></div></div></div>
+
+<!-- Diese zwei verlangen eine Antwort: kein Schliessen per Kreuz oder Hintergrund -->
+<div class="modal fest" id="modalOvercurrent"><div class="modal-content" role="alertdialog"><div class="modal-body">
+  <div class="etitel"><svg class="warn" viewBox="0 0 52 52" aria-hidden="true"><use href="#warn"/></svg><h2 data-i18n="h065">Überstrom erkannt</h2></div>
+  <p id="ocMessage"></p><p id="ocHint"></p>
+  <button class="btn btn-rot hoch" onclick="sendCmd('oc_stop');closeModal('modalOvercurrent')" data-i18n="h113">Stoppen</button>
+  <button class="btn" onclick="sendCmd('oc_ignore');closeModal('modalOvercurrent')" data-i18n="h112">Ignorieren &amp; weiter tanken</button>
+</div></div></div>
+<div class="modal fest" id="modalEmgResume"><div class="modal-content" role="alertdialog"><div class="modal-body">
+  <div class="etitel"><svg class="warn" viewBox="0 0 52 52" aria-hidden="true"><use href="#warn"/></svg><h2 data-i18n="h066">Notaus aufgehoben</h2></div>
+  <p data-i18n="h067">Vorgang wurde durch Notaus unterbrochen.</p><p data-i18n="emgFrage"></p>
+  <button class="btn btn-rot hoch" onclick="sendCmd('emg_reset');closeModal('modalEmgResume')" data-i18n="h115">Abbrechen &amp; Reset</button>
+  <button class="btn" onclick="sendCmd('emg_resume');closeModal('modalEmgResume')" data-i18n="h114">Fortsetzen</button>
+</div></div></div>
+
+<div id="toastContainer" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
